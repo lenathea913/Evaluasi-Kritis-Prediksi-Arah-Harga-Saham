@@ -1,0 +1,6 @@
+{
+  "cutoff": "2021-01-01",
+  "jumlah_test": 1204,
+  "akurasi_majoritas": 0.5598006644518272,
+  "akurasi_naif": 0.45514950166112955
+}

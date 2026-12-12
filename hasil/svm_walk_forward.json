@@ -1,0 +1,47 @@
+[
+  {
+    "train_mulai": 2015,
+    "train_akhir": 2020,
+    "test_mulai": 2021,
+    "test_akhir": 2021,
+    "jumlah_train": 1486,
+    "jumlah_test": 247,
+    "akurasi": 0.5789473684210527
+  },
+  {
+    "train_mulai": 2015,
+    "train_akhir": 2021,
+    "test_mulai": 2022,
+    "test_akhir": 2022,
+    "jumlah_train": 1733,
+    "jumlah_test": 246,
+    "akurasi": 0.5203252032520326
+  },
+  {
+    "train_mulai": 2015,
+    "train_akhir": 2022,
+    "test_mulai": 2023,
+    "test_akhir": 2023,
+    "jumlah_train": 1979,
+    "jumlah_test": 239,
+    "akurasi": 0.5732217573221757
+  },
+  {
+    "train_mulai": 2015,
+    "train_akhir": 2023,
+    "test_mulai": 2024,
+    "test_akhir": 2024,
+    "jumlah_train": 2218,
+    "jumlah_test": 237,
+    "akurasi": 0.5822784810126582
+  },
+  {
+    "train_mulai": 2015,
+    "train_akhir": 2024,
+    "test_mulai": 2025,
+    "test_akhir": 2025,
+    "jumlah_train": 2455,
+    "jumlah_test": 235,
+    "akurasi": 0.5829787234042553
+  }
+]

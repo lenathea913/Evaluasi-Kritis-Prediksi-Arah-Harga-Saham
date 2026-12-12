@@ -1,0 +1,35 @@
+{
+  "akurasi_rata_rata": 0.5677429404697254,
+  "folds": [
+    {
+      "test_year": 2021,
+      "jumlah_train": 1486,
+      "jumlah_test": 247,
+      "akurasi": 0.5668016194331984
+    },
+    {
+      "test_year": 2022,
+      "jumlah_train": 1733,
+      "jumlah_test": 246,
+      "akurasi": 0.524390243902439
+    },
+    {
+      "test_year": 2023,
+      "jumlah_train": 1979,
+      "jumlah_test": 239,
+      "akurasi": 0.5355648535564853
+    },
+    {
+      "test_year": 2024,
+      "jumlah_train": 2218,
+      "jumlah_test": 237,
+      "akurasi": 0.5949367088607594
+    },
+    {
+      "test_year": 2025,
+      "jumlah_train": 2455,
+      "jumlah_test": 235,
+      "akurasi": 0.6170212765957447
+    }
+  ]
+}

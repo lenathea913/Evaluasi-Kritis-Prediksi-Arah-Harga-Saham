@@ -1,0 +1,28 @@
+{
+  "scenarios": [
+    {
+      "Biaya_per_putaran": 0.0,
+      "Return_Strategi": 1.3921098504341005,
+      "Return_Buy_Hold": 0.33949878281944823,
+      "Total_Transaksi": 279,
+      "Tanggal_Mulai": "2021-01-04",
+      "Tanggal_Akhir": "2025-12-30"
+    },
+    {
+      "Biaya_per_putaran": 0.002,
+      "Return_Strategi": 0.3683655713376732,
+      "Return_Buy_Hold": 0.33949878281944823,
+      "Total_Transaksi": 279,
+      "Tanggal_Mulai": "2021-01-04",
+      "Tanggal_Akhir": "2025-12-30"
+    },
+    {
+      "Biaya_per_putaran": 0.004,
+      "Return_Strategi": -0.21812641755680773,
+      "Return_Buy_Hold": 0.33949878281944823,
+      "Total_Transaksi": 279,
+      "Tanggal_Mulai": "2021-01-04",
+      "Tanggal_Akhir": "2025-12-30"
+    }
+  ]
+}
